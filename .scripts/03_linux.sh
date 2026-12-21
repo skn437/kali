@@ -12,30 +12,30 @@ package_install() {
 
 c_cpp() {
   # Clang/LLVM
-  brew install llvm
+  brew install llvm -y
 
   # CMake
-  brew install cmake
+  brew install cmake -y
 
   package_install "C/C++"
 }
 
 shellscript() {
   # SHFMT
-  brew install shfmt
+  brew install shfmt -y
 
   # Shell Check
-  brew install shellcheck
+  brew install shellcheck -y
 
   package_install "Shell Script"
 }
 
 typescript() {
   # TypeScript: It automatically installs `Node` & `Python` to their latest versions
-  brew install typescript
+  brew install typescript -y
 
   # Node.js 24
-  brew install node@24
+  brew install node@24 -y
 
   # Export `Node.js 24` Binary to the "Path"
   echo 'export PATH="/home/linuxbrew/.linuxbrew/opt/node@24/bin:$PATH"' >>"$HOME/.zshrc"
@@ -44,13 +44,13 @@ typescript() {
   brew link --overwrite node@24
 
   # PNPM, Prettier, Concurrently
-  brew install pnpm prettier
+  brew install pnpm prettier -y
   npm install -g concurrently
 
   # Bun.js
   brew trust --formula oven-sh/bun/bun
   brew tap oven-sh/bun
-  brew install bun
+  brew install bun -y
 
   # Export `Bun.js Binary` to the "Path"
   echo 'export PATH="$HOME/.bun/bin:$PATH"' >>"$HOME/.zshrc"
@@ -60,10 +60,10 @@ typescript() {
 
 java() {
   # Maven & Gradle: It automatically installs `OpenJDK` To its latest version
-  brew install maven gradle
+  brew install maven gradle -y
 
   # Open JDK 25
-  brew install openjdk@25
+  brew install openjdk@25 -y
 
   # Export `Java Home` to the "Path"
   echo 'export JAVA_HOME="/home/linuxbrew/.linuxbrew/opt/openjdk@25/libexec"' >>"$HOME/.zshrc"
@@ -88,17 +88,17 @@ java() {
 
 kotlin() {
   # Kotlin
-  brew install kotlin
+  brew install kotlin -y
 
   # Ktlint
-  brew install ktlint
+  brew install ktlint -y
 
   package_install "Kotlin"
 }
 
 go() {
   # Go
-  brew install go
+  brew install go -y
 
   # Export `Go Root` to the "Path"
   echo 'export GOROOT="/home/linuxbrew/.linuxbrew/opt/go/libexec"' >>"$HOME/.zshrc"
@@ -107,23 +107,23 @@ go() {
   echo 'export PATH="$GOROOT:$PATH"' >>"$HOME/.zshrc"
 
   # Go tools
-  brew install gopls delve staticcheck
+  brew install gopls delve staticcheck -y
 
   # Go Task, Lefthook & Go Releaser
-  brew install go-task lefthook goreleaser
+  brew install go-task lefthook goreleaser -y
 
   package_install "Go"
 }
 
 python() {
   # UV
-  brew install uv
+  brew install uv -y
 
   # Ruff
-  brew install ruff
+  brew install ruff -y
 
   # PyLint
-  brew install pylint
+  brew install pylint -y
 }
 
 rust() {
@@ -131,7 +131,7 @@ rust() {
   gnome-terminal -- bash -c "printf 'Preparing to initialize rust... \n' && sudo apt update && sudo apt upgrade -y && sudo apt autoremove -y && curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh && echo 'Rust Installed!'; read -n 1 KEY"
 
   # SCCache
-  brew install sccache
+  brew install sccache -y
 
   # Add "Rust Binaries" to the "Path"
   echo 'export PATH="$HOME/.cargo/bin:$PATH"' >>"$HOME/.zshrc"
