@@ -11,7 +11,7 @@ oh_my_posh() {
   printf "TERM = %s \n" "$(echo $TERM)"
 
   # Install "Oh My Posh"
-  brew install oh-my-posh
+  brew install oh-my-posh -y
 }
 
 oh_my_posh_init() {
