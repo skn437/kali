@@ -12,35 +12,35 @@ package_install() {
 
 devtools() {
   # Fastfetch
-  brew install fastfetch
+  brew install fastfetch -y
 
   # YQ & XMLStarlet
-  brew install yq xmlstarlet
+  brew install yq xmlstarlet -y
 
   # Dive
-  brew install dive
+  brew install dive -y
 
   # Package Config
-  brew install pkgconf
+  brew install pkgconf -y
 
   # Watchman
-  brew install watchman
+  brew install watchman -y
 
   #RipGrep
-  brew install ripgrep
+  brew install ripgrep -y
 
   package_install "Devtools"
 }
 
 rust_tools() {
   # Cargo Binstall
-  brew install cargo-binstall
+  brew install cargo-binstall -y
 
   # Rust Owl
   cargo binstall rustowl
 
   # Trunk
-  brew install trunk
+  brew install trunk -y
 }
 
 brew_prepare && devtools && rust_tools
