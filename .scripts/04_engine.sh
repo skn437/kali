@@ -12,14 +12,14 @@ package_install() {
 
 server_engine() {
   # NGINX
-  brew install nginx
+  brew install nginx -y
 
   # Turso DB
   brew trust --formula tursodatabase/tap/turso
-  brew install tursodatabase/tap/turso
+  brew install tursodatabase/tap/turso -y
 
   # Kafka: It automatically installs `Zookeeper` to its latest version
-  brew install kafka
+  brew install kafka -y
 
   package_install "Server Engine"
 }
