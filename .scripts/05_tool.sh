@@ -37,7 +37,7 @@ rust_tools() {
   brew install cargo-binstall -y
 
   # Rust Owl
-  cargo binstall rustowl
+  #cargo binstall rustowl
 
   # Trunk
   brew install trunk -y
