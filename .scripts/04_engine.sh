@@ -15,6 +15,7 @@ server_engine() {
   brew install nginx -y
 
   # Turso DB
+  brew trust --formula libsql/sqld/sqld
   brew trust --formula tursodatabase/tap/turso
   brew install tursodatabase/tap/turso -y
 
