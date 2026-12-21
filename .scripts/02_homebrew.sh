@@ -13,6 +13,8 @@ homebrew() {
   # Add `Homebrew` to the "Path"
   test -d $HOME/.linuxbrew && eval "$($HOME/.linuxbrew/bin/brew shellenv)"
   test -d /home/linuxbrew/.linuxbrew && eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
+
+  printf "\n %s" "# Custom Commands" >>"$HOME/.zshrc"
   echo "eval \"\$($(brew --prefix)/bin/brew shellenv)\"" >>"$HOME/.zshrc"
 }
 
