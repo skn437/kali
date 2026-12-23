@@ -8,7 +8,7 @@
     "javascript": "javascriptreact",
     "typescript": "typescriptreact",
     "postcss": "css",
-    "ejs": "html",
+    "ejs": "html"
   },
   "files.associations": {
     "*.css": "tailwindcss",
@@ -24,7 +24,7 @@
     "phpstan.neon": "yaml",
     "*.lock": "jsonl",
     "Cargo.lock": "toml",
-    "uv.lock": "toml",
+    "uv.lock": "toml"
   },
   "files.readonlyInclude": {
     ".git/**": true,
@@ -83,12 +83,12 @@
     "**/storage/**": true,
     "**/target/**": true,
     "**/vendor/**": true,
-    "**/wwwroot/**": true,
+    "**/wwwroot/**": true
   },
   "git.defaultBranchName": "master",
   "git.autorefresh": true,
   "gitlens.advanced.messages": {
-    "suppressCreatePullRequestPrompt": true,
+    "suppressCreatePullRequestPrompt": true
   },
   "window.zoomLevel": 0.7,
   "files.eol": "\n",
@@ -98,7 +98,7 @@
   "terminal.integrated.suggest.quickSuggestions": {
     "commands": "off",
     "arguments": "off",
-    "unknown": "off",
+    "unknown": "off"
   },
   "terminal.integrated.suggest.suggestOnTriggerCharacters": false,
   "terminal.integrated.suggest.inlineSuggestion": "off",
@@ -115,7 +115,7 @@
   "editor.quickSuggestions": {
     "other": "on",
     "comments": "on",
-    "strings": "on",
+    "strings": "on"
   },
   "editor.cursorBlinking": "smooth",
   "editor.cursorSmoothCaretAnimation": "on",
@@ -127,7 +127,7 @@
   "workbench.productIconTheme": "material-product-icons",
   "workbench.panel.showLabels": false,
   "workbench.colorCustomizations": {
-    "gitDecoration.ignoredResourceForeground": "#434343",
+    "gitDecoration.ignoredResourceForeground": "#434343"
   },
   "workbench.secondarySideBar.defaultVisibility": "visible",
   "livePreview.portNumber": 5000,
@@ -315,6 +315,7 @@
     "db": "../../../../../../.jetbrains/custom-icons/database-folder",
     "data": "../../../../../../.jetbrains/custom-icons/database-folder",
     "markdown": "../../../../../../.jetbrains/custom-icons/markdown-folder",
+    "markdowns": "../../../../../../.jetbrains/custom-icons/markdown-folder",
     "src": "../../../../../../.jetbrains/custom-icons/source-folder",
     "test": "../../../../../../.jetbrains/custom-icons/test-folder",
     "tests": "../../../../../../.jetbrains/custom-icons/test-folder",
@@ -360,7 +361,7 @@
     "meta": "../../../../../../.jetbrains/custom-icons/meta-folder",
     ".vercel": "../../../../../../.jetbrains/custom-icons/vercel-folder",
     "vercel": "../../../../../../.jetbrains/custom-icons/vercel-folder",
-    "example": "../../../../../../.jetbrains/custom-icons/analysis-folder",
+    "example": "../../../../../../.jetbrains/custom-icons/example-folder",
     // Python
     "python": "../../../../../../.jetbrains/custom-icons/py-folder",
     "python3.14": "../../../../../../.jetbrains/custom-icons/py-folder",
@@ -518,7 +519,7 @@
     "factory": "../../../../../../.jetbrains/custom-icons/factory-folder",
     "factories": "../../../../../../.jetbrains/custom-icons/factory-folder",
     // Robots
-    "robots": "../../../../../../.jetbrains/custom-icons/robots-folder",
+    "robots": "../../../../../../.jetbrains/custom-icons/robots-folder"
   },
   "material-icon-theme.files.associations": {
     // .Env
@@ -939,6 +940,7 @@
     "[...id].astro": "../../../../.jetbrains/custom-icons/astro-dynamic-id",
     "astro.config.mjs": "../../../../.jetbrains/custom-icons/astro-config",
     "astro.config.ts": "../../../../.jetbrains/custom-icons/astro-config",
+    "content.config.ts": "../../../../.jetbrains/custom-icons/astro-config-content",
     "*.txt.ts": "../../../../.jetbrains/custom-icons/ts-query",
     "*.js.ts": "../../../../.jetbrains/custom-icons/ts-query",
     "*.json.ts": "../../../../.jetbrains/custom-icons/ts-query",
@@ -1211,13 +1213,13 @@
     "sitemap-0.xml": "../../../../.jetbrains/custom-icons/sitemap",
     "sitemap-1.xml": "../../../../.jetbrains/custom-icons/sitemap",
     "sitemap-2.xml": "../../../../.jetbrains/custom-icons/sitemap",
-    "sitemap-3.xml": "../../../../.jetbrains/custom-icons/sitemap",
+    "sitemap-3.xml": "../../../../.jetbrains/custom-icons/sitemap"
   },
   "[css]": {
     "editor.semanticHighlighting.enabled": true,
     "editor.tabSize": 2,
     "editor.formatOnSave": true,
-    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
   },
   "css.lint.float": "warning",
   "css.lint.duplicateProperties": "warning",
@@ -1228,7 +1230,7 @@
     "editor.semanticHighlighting.enabled": true,
     "editor.tabSize": 2,
     "editor.formatOnSave": true,
-    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
   },
   "tailwindCSS.emmetCompletions": true,
   "tailwindCSS.colorDecorators": true,
@@ -1253,19 +1255,19 @@
     "markdoc",
     "php",
     "svelte",
-    "typescriptreact",
+    "typescriptreact"
   ],
   "[postcss]": {
     "editor.semanticHighlighting.enabled": true,
     "editor.tabSize": 2,
     "editor.formatOnSave": true,
-    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
   },
   "[scss]": {
     "editor.semanticHighlighting.enabled": true,
     "editor.tabSize": 2,
     "editor.formatOnSave": true,
-    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
   },
   "scss.lint.important": "warning",
   "scss.lint.float": "warning",
@@ -1289,13 +1291,13 @@
     "scss",
     "svelte",
     "tailwindcss",
-    "typescriptreact",
+    "typescriptreact"
   ],
   "[html]": {
     "editor.semanticHighlighting.enabled": true,
     "editor.tabSize": 2,
     "editor.formatOnSave": true,
-    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
   },
   "html.format.indentInnerHtml": true,
   "alpine-intellisense.settings.languageScopes": "astro,html,javascript,javascriptreact,typescript,typescriptreact,php,blade",
@@ -1303,26 +1305,26 @@
     "editor.semanticHighlighting.enabled": true,
     "editor.tabSize": 2,
     "editor.formatOnSave": true,
-    "editor.defaultFormatter": "foxundermoon.shell-format",
+    "editor.defaultFormatter": "foxundermoon.shell-format"
   },
   "[ignore]": {
     "editor.semanticHighlighting.enabled": true,
     "editor.tabSize": 2,
     "editor.formatOnSave": true,
-    "editor.defaultFormatter": "foxundermoon.shell-format",
+    "editor.defaultFormatter": "foxundermoon.shell-format"
   },
   "[properties]": {
     "editor.semanticHighlighting.enabled": true,
     "editor.tabSize": 2,
     "editor.formatOnSave": true,
-    "editor.defaultFormatter": "foxundermoon.shell-format",
+    "editor.defaultFormatter": "foxundermoon.shell-format"
   },
   "[shellscript]": {
     "files.eol": "\n",
     "editor.semanticHighlighting.enabled": true,
     "editor.tabSize": 2,
     "editor.formatOnSave": true,
-    "editor.defaultFormatter": "foxundermoon.shell-format",
+    "editor.defaultFormatter": "foxundermoon.shell-format"
   },
   "shellformat.path": "/home/linuxbrew/.linuxbrew/bin/shfmt",
   "shellcheck.executablePath": "/home/linuxbrew/.linuxbrew/bin/shellcheck",
@@ -1331,7 +1333,7 @@
     "editor.semanticHighlighting.enabled": true,
     "editor.tabSize": 2,
     "editor.formatOnSave": true,
-    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
   },
   "json.schemaDownload.enable": true,
   "json.schemas": [
@@ -1339,14 +1341,14 @@
       "https://www.schemastore.org/eslintrc.json": ["eslintrc.json"],
       "https://www.schemastore.org/package.json": ["package.json"],
       "https://json.schemastore.org/omnisharp.json": ["omnisharp.json"],
-      "https://openapi.vercel.sh/vercel.json": ["vercel.json"],
-    },
+      "https://openapi.vercel.sh/vercel.json": ["vercel.json"]
+    }
   ],
   "[toml]": {
     "editor.semanticHighlighting.enabled": true,
     "editor.tabSize": 2,
     "editor.formatOnSave": true,
-    "editor.defaultFormatter": "bodil.prettier-toml",
+    "editor.defaultFormatter": "bodil.prettier-toml"
   },
   "evenBetterToml.schema.enabled": true,
   "evenBetterToml.formatter.allowedBlankLines": 1,
@@ -1357,14 +1359,14 @@
     "editor.semanticHighlighting.enabled": true,
     "editor.tabSize": 2,
     "editor.formatOnSave": true,
-    "editor.defaultFormatter": "DotJoshJohnson.xml",
+    "editor.defaultFormatter": "DotJoshJohnson.xml"
   },
   "xml.workspaceIndex.enabled": true,
   "xml.workspaceIndex.headLimits": {
     "**/*.xml": "64KB",
     "**/*.xsd": "512KB",
     "**/*.dtd": "512KB",
-    "**/*.wsdl": "512KB",
+    "**/*.wsdl": "512KB"
   },
   "[yaml]": {
     "editor.insertSpaces": true,
@@ -1373,12 +1375,12 @@
     "editor.semanticHighlighting.enabled": true,
     "editor.tabSize": 2,
     "editor.formatOnSave": true,
-    "editor.defaultFormatter": "redhat.vscode-yaml",
+    "editor.defaultFormatter": "redhat.vscode-yaml"
   },
   "yaml.schemas": {
     "https://taskfile.dev/schema.json": ["taskfile.yaml"],
     "kubernetes": ["*.deployment.yaml", "*.statefulset.yaml"],
-    "https://json.schemastore.org/lefthook.json": ["lefthook.yaml"],
+    "https://json.schemastore.org/lefthook.json": ["lefthook.yaml"]
   },
   "yaml.schemaStore.enable": true,
   "yaml.disableSchemaDetection": [
@@ -1387,32 +1389,32 @@
     "**/.gitea/workflows/*.yml",
     "**/.gitea/workflows/*.yaml",
     "**/.forgejo/workflows/*.yml",
-    "**/.forgejo/workflows/*.yaml",
+    "**/.forgejo/workflows/*.yaml"
   ],
   "[graphql]": {
     "editor.semanticHighlighting.enabled": true,
     "editor.tabSize": 2,
     "editor.formatOnSave": true,
-    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
   },
   "database-client.autoSync": true,
   "[sql]": {
     "editor.semanticHighlighting.enabled": true,
     "editor.tabSize": 2,
     "editor.formatOnSave": true,
-    "editor.defaultFormatter": "inferrinizzard.prettier-sql-vscode",
+    "editor.defaultFormatter": "inferrinizzard.prettier-sql-vscode"
   },
   "[nginx]": {
     "editor.semanticHighlighting.enabled": true,
     "editor.tabSize": 2,
     "editor.formatOnSave": true,
-    "editor.defaultFormatter": "AaaaronZhou.nginx-config-formatter-vscode-extension",
+    "editor.defaultFormatter": "AaaaronZhou.nginx-config-formatter-vscode-extension"
   },
   "[robots-txt]": {
     "editor.semanticHighlighting.enabled": true,
     "editor.tabSize": 2,
     "editor.formatOnSave": true,
-    "editor.defaultFormatter": "darian-benam.vscode-robots-dot-txt-support",
+    "editor.defaultFormatter": "darian-benam.vscode-robots-dot-txt-support"
   },
   "[python]": {
     "editor.semanticHighlighting.enabled": true,
@@ -1420,9 +1422,9 @@
     "editor.formatOnSave": true,
     "editor.codeActionsOnSave": {
       "source.fixAll.ruff": "explicit",
-      "source.organizeImports.ruff": "explicit",
+      "source.organizeImports.ruff": "explicit"
     },
-    "editor.defaultFormatter": "charliermarsh.ruff",
+    "editor.defaultFormatter": "charliermarsh.ruff"
   },
   "python.analysis.typeCheckingMode": "strict",
   "python.terminal.useEnvFile": true,
@@ -1431,20 +1433,20 @@
   "notebook.formatOnSave.enabled": true,
   "notebook.codeActionsOnSave": {
     "notebook.source.fixAll.ruff": "explicit",
-    "notebook.source.organizeImports.ruff": "explicit",
+    "notebook.source.organizeImports.ruff": "explicit"
   },
   "[rust]": {
     "editor.semanticHighlighting.enabled": true,
     "editor.tabSize": 2,
     "editor.formatOnSave": true,
-    "editor.defaultFormatter": "statiolake.vscode-rustfmt",
+    "editor.defaultFormatter": "statiolake.vscode-rustfmt"
   },
   "[typescript]": {
     "togglequotes.chars": ["\"", "'", "`"],
     "editor.semanticHighlighting.enabled": true,
     "editor.tabSize": 2,
     "editor.formatOnSave": true,
-    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
   },
   "js/ts.tsdk.path": "/home/linuxbrew/.linuxbrew/opt/typescript/libexec/lib/node_modules/typescript",
   "js/ts.updateImportsOnFileMove.enabled": "always",
@@ -1454,7 +1456,7 @@
     "editor.semanticHighlighting.enabled": true,
     "editor.tabSize": 2,
     "editor.formatOnSave": true,
-    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
   },
   "[javascript]": {
     "editor.maxTokenizationLineLength": 2500,
@@ -1462,7 +1464,7 @@
     "editor.semanticHighlighting.enabled": true,
     "editor.tabSize": 2,
     "editor.formatOnSave": true,
-    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
   },
   "[javascriptreact]": {
     "editor.maxTokenizationLineLength": 2500,
@@ -1470,13 +1472,13 @@
     "editor.semanticHighlighting.enabled": true,
     "editor.tabSize": 2,
     "editor.formatOnSave": true,
-    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
   },
   "[astro]": {
     "editor.semanticHighlighting.enabled": true,
     "editor.tabSize": 2,
     "editor.formatOnSave": true,
-    "editor.defaultFormatter": "astro-build.astro-vscode",
+    "editor.defaultFormatter": "astro-build.astro-vscode"
   },
   "astro.content-intellisense": true,
   "astro.updateImportsOnFileMove.enabled": true,
@@ -1485,7 +1487,7 @@
     "editor.semanticHighlighting.enabled": true,
     "editor.tabSize": 2,
     "editor.formatOnSave": true,
-    "editor.defaultFormatter": "svelte.svelte-vscode",
+    "editor.defaultFormatter": "svelte.svelte-vscode"
   },
   "svelte.enable-ts-plugin": true,
   "[svg]": {
@@ -1494,7 +1496,7 @@
     "editor.semanticHighlighting.enabled": true,
     "editor.tabSize": 2,
     "editor.formatOnSave": true,
-    "editor.defaultFormatter": "jock.svg",
+    "editor.defaultFormatter": "jock.svg"
   },
   "svg.preview.mode": "svg",
   "[markdown]": {
@@ -1506,20 +1508,20 @@
     "editor.semanticHighlighting.enabled": true,
     "editor.tabSize": 2,
     "editor.formatOnSave": true,
-    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
   },
   "markdownlint.appliesTo": "allFiles",
   "[markdoc]": {
     "editor.semanticHighlighting.enabled": true,
     "editor.tabSize": 2,
     "editor.formatOnSave": true,
-    "editor.defaultFormatter": "stripe.markdoc-language-support",
+    "editor.defaultFormatter": "stripe.markdoc-language-support"
   },
   "[mdx]": {
     "editor.semanticHighlighting.enabled": true,
     "editor.tabSize": 2,
     "editor.formatOnSave": true,
-    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
   },
   "explorer.compactFolders": true,
   "explorer.fileNesting.enabled": true,
@@ -1567,7 +1569,7 @@
     "*.sqlite3": "${capture}.${extname}-*",
     "*.db3": "${capture}.${extname}-*",
     "*.sdb": "${capture}.${extname}-*",
-    "*.s3db": "${capture}.${extname}-*",
+    "*.s3db": "${capture}.${extname}-*"
   },
   "redhat.telemetry.enabled": true,
   "code-runner.executorMap": {
@@ -1581,7 +1583,7 @@
     "python": "python3",
     "rust": "cd $workspaceRoot && cargo run",
     "shellscript": "bash",
-    "typescript": "bun",
+    "typescript": "bun"
   },
   "code-runner.executorMapByGlob": {
     "*.d.ts": "cd $workspaceRoot && printf 'Cannot Run TypeScript Type Definition File! \n'",
@@ -1597,11 +1599,11 @@
     "build.gradle.kts": "cd $workspaceRoot && gradle clean build",
     "settings.gradle.kts": "cd $workspaceRoot && gradle clean build",
     "composer.json": "cd $workspaceRoot && composer run dev",
-    "*.blade.php": "cd $workspaceRoot && composer run dev",
+    "*.blade.php": "cd $workspaceRoot && composer run dev"
   },
   "code-runner.executorMapByFileExtension": {
     ".svelte": "cd $workspaceRoot && pnpm run dev",
-    ".astro": "cd $workspaceRoot && pnpm run dev",
+    ".astro": "cd $workspaceRoot && pnpm run dev"
   },
   "code-runner.clearPreviousOutput": true,
   "code-runner.runInTerminal": true,
@@ -1609,116 +1611,116 @@
   "emojisense.languages": {
     "astro": {
       "markupCompletionsEnabled": false,
-      "emojiDecoratorsEnabled": false,
+      "emojiDecoratorsEnabled": false
     },
     "blade": {
       "markupCompletionsEnabled": false,
-      "emojiDecoratorsEnabled": false,
+      "emojiDecoratorsEnabled": false
     },
     "c": {
       "markupCompletionsEnabled": false,
-      "emojiDecoratorsEnabled": false,
+      "emojiDecoratorsEnabled": false
     },
     "cpp": {
       "markupCompletionsEnabled": false,
-      "emojiDecoratorsEnabled": false,
+      "emojiDecoratorsEnabled": false
     },
     "ejs": {
       "markupCompletionsEnabled": false,
-      "emojiDecoratorsEnabled": false,
+      "emojiDecoratorsEnabled": false
     },
     "git-commit": {
       "markupCompletionsEnabled": false,
-      "emojiDecoratorsEnabled": false,
+      "emojiDecoratorsEnabled": false
     },
     "go": {
       "markupCompletionsEnabled": false,
-      "emojiDecoratorsEnabled": false,
+      "emojiDecoratorsEnabled": false
     },
     "html": {
       "markupCompletionsEnabled": false,
-      "emojiDecoratorsEnabled": false,
+      "emojiDecoratorsEnabled": false
     },
     "java": {
       "markupCompletionsEnabled": false,
-      "emojiDecoratorsEnabled": false,
+      "emojiDecoratorsEnabled": false
     },
     "javascript": {
       "markupCompletionsEnabled": false,
-      "emojiDecoratorsEnabled": false,
+      "emojiDecoratorsEnabled": false
     },
     "javascriptreact": {
       "markupCompletionsEnabled": false,
-      "emojiDecoratorsEnabled": false,
+      "emojiDecoratorsEnabled": false
     },
     "json": {
       "markupCompletionsEnabled": false,
-      "emojiDecoratorsEnabled": false,
+      "emojiDecoratorsEnabled": false
     },
     "kotlin": {
       "markupCompletionsEnabled": false,
-      "emojiDecoratorsEnabled": false,
+      "emojiDecoratorsEnabled": false
     },
     "markdown": {
       "markupCompletionsEnabled": false,
-      "emojiDecoratorsEnabled": false,
+      "emojiDecoratorsEnabled": false
     },
     "markdoc": {
       "markupCompletionsEnabled": false,
-      "emojiDecoratorsEnabled": false,
+      "emojiDecoratorsEnabled": false
     },
     "mdx": {
       "markupCompletionsEnabled": false,
-      "emojiDecoratorsEnabled": false,
+      "emojiDecoratorsEnabled": false
     },
     "php": {
       "markupCompletionsEnabled": false,
-      "emojiDecoratorsEnabled": false,
+      "emojiDecoratorsEnabled": false
     },
     "plaintext": {
       "markupCompletionsEnabled": false,
-      "emojiDecoratorsEnabled": false,
+      "emojiDecoratorsEnabled": false
     },
     "python": {
       "markupCompletionsEnabled": false,
-      "emojiDecoratorsEnabled": false,
+      "emojiDecoratorsEnabled": false
     },
     "rust": {
       "markupCompletionsEnabled": false,
-      "emojiDecoratorsEnabled": false,
+      "emojiDecoratorsEnabled": false
     },
     "shellscript": {
       "markupCompletionsEnabled": false,
-      "emojiDecoratorsEnabled": false,
+      "emojiDecoratorsEnabled": false
     },
     "svelte": {
       "markupCompletionsEnabled": false,
-      "emojiDecoratorsEnabled": false,
+      "emojiDecoratorsEnabled": false
     },
     "svg": {
       "markupCompletionsEnabled": false,
-      "emojiDecoratorsEnabled": false,
+      "emojiDecoratorsEnabled": false
     },
     "toml": {
       "markupCompletionsEnabled": false,
-      "emojiDecoratorsEnabled": false,
+      "emojiDecoratorsEnabled": false
     },
     "typescript": {
       "markupCompletionsEnabled": false,
-      "emojiDecoratorsEnabled": false,
+      "emojiDecoratorsEnabled": false
     },
     "typescriptreact": {
       "markupCompletionsEnabled": false,
-      "emojiDecoratorsEnabled": false,
+      "emojiDecoratorsEnabled": false
     },
     "xml": {
       "markupCompletionsEnabled": false,
-      "emojiDecoratorsEnabled": false,
+      "emojiDecoratorsEnabled": false
     },
     "yaml": {
       "markupCompletionsEnabled": false,
-      "emojiDecoratorsEnabled": false,
-    },
+      "emojiDecoratorsEnabled": false
+    }
   },
   "auto-close-tag.activationOnLanguage": [
     "ejs",
@@ -1730,8 +1732,8 @@
     "blade",
     "apacheconf",
     "javascriptreact",
-    "typescriptreact",
+    "typescriptreact"
   ],
-  "todo-tree.ripgrep.ripgrep": "/home/linuxbrew/.linuxbrew/bin/rg",
+  "todo-tree.ripgrep.ripgrep": "/home/linuxbrew/.linuxbrew/bin/rg"
 }
 ```
